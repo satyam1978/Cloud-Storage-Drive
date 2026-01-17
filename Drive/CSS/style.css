@@ -1,0 +1,75 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500;600&display=swap');
+
+* {
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+*:focus {
+    box-shadow: none !important;
+}
+
+body {
+    background-image: url("../Images/bg.jpg");
+    background-size: cover;
+}
+
+.hero {
+    padding: 4rem 0;
+}
+
+.badge-ghost {
+    background: rgba(0, 0, 0, 0.04);
+    border-radius: 8px;
+    padding: .35rem .6rem;
+}
+
+.card-feature {
+    min-height: 260px;
+}
+
+.plan-price {
+    font-weight: 700;
+    font-size: 1.9rem;
+}
+
+.check {
+    color: #0d6efd;
+    margin-right: .5rem;
+}
+
+.most-popular {
+    transform: translateY(-12px);
+    box-shadow: 0 8px 30px rgba(13, 110, 253, 0.12);
+}
+
+footer {
+    padding: 2rem 0;
+    color: #6c757d;
+}
+
+.main_con {
+    margin-top: 30px;
+}
+
+.sign-up {
+    box-shadow: 0 0 10px #fff;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+.passw {
+    position: relative;
+}
+
+.pass-eye {
+    position: absolute;
+    top: 43px;
+    right: 13px;
+    cursor: pointer;
+    color: #949292;
+}
